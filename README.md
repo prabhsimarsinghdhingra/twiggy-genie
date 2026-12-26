@@ -24,7 +24,15 @@ Use it as `Authorization: Bearer <token>`. Accounts: POST /api/signup {email,pas
 - Run evals with `python evals.py <url>`. Success checks are heuristic; read the replies.
 
 ## Eval results
-Not run with a real model yet.
+Model: gemini-3.5-flash-lite, 40 sample intents, local run.
+
+- Success: 36/40 (90%). Failed: 4, 9. Errors: 27, 32.
+- Constraint violations: 0 in the 38 completed runs.
+- Average tool calls: 2.4. Average latency: 25.4 s. Total cost: USD 0.109.
+- A later check of intents 1-9, after a prompt change, passed 8/9 (4 and 9 passed, 8 failed).
+- Scoring was corrected after run 2 (valid refusals had counted as failures), so earlier runs are not directly comparable.
+- One failure and change: Genie asked for a cuisine when diet and budget were enough. Loosening that rule then made it act on "something nice", so the rule was tightened.
 
 ## Production settings
 DATABASE_URL, WEB_CONCURRENCY=2, DB_POOL=5, TRUSTED_HOPS (proxies in front, for per-IP limits).
+
