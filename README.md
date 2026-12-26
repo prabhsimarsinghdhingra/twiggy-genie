@@ -36,3 +36,6 @@ Model: gemini-3.5-flash-lite, 40 sample intents, local run.
 ## Production settings
 DATABASE_URL, WEB_CONCURRENCY=2, DB_POOL=5, TRUSTED_HOPS (proxies in front, for per-IP limits).
 
+
+## Live demo
+https://twiggy-genie-lwij.onrender.com
