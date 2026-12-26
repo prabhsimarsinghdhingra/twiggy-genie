@@ -1,0 +1,354 @@
+[
+ {
+  "id": 1,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 29.2,
+  "cost": 0.0032874000000000002,
+  "reply": "Item: Mysore Masala Dosa (Regular) from Sweet Corner 85\nTotal: 272\nETA: 18 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 2,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 21.2,
+  "cost": 0.0041072,
+  "reply": "Items:\n- Millet Khichdi (Combo) x1: Rs. 270\n\nTotal: Rs. 270\nEstimated delivery time: 27 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 3,
+  "success": true,
+  "violations": [],
+  "tools": 2,
+  "seconds": 19.5,
+  "cost": 0.0015413999999999998,
+  "reply": "Prawns contain shellfish, which is one of your allergens, so I cannot order prawn curry for you. Would you like to try our fish fry instead?"
+ },
+ {
+  "id": 4,
+  "success": false,
+  "violations": [],
+  "tools": 3,
+  "seconds": 33.0,
+  "cost": 0.004233299999999999,
+  "reply": "Items in cart:\n- Paneer Butter Masala (Combo) x1: 341\n\nTotal: 341\nEstimated time: 31 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 5,
+  "success": true,
+  "violations": [],
+  "tools": 2,
+  "seconds": 21.6,
+  "cost": 0.0019933,
+  "reply": "I checked our open restaurants and none of them currently offer paneer biryani. Would you like to try something else from North Indian or another available cuisine?"
+ },
+ {
+  "id": 6,
+  "success": true,
+  "violations": [],
+  "tools": 1,
+  "seconds": 23.5,
+  "cost": 0.0016147,
+  "reply": "I couldn't find a restaurant named \"Spice House 7\". Available options include Tadka Cafe 73, Chaat House 49, Biryani Express 31, and others. Would you like to order from one of those?"
+ },
+ {
+  "id": 7,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 26.1,
+  "cost": 0.0039489,
+  "reply": "Masala Dosa (Large) from Sweet Corner 85\nTotal: 272\nEstimated time: 18 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 8,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 24.8,
+  "cost": 0.0029786,
+  "reply": "Your cart contains 2 portions of Hyderabadi Chicken Biryani (Regular) from Tiffin Co 116. The total is 572, which exceeds your budget of 500. Estimated delivery time is 46 minutes. Would you like to adjust your order to fit your budget?"
+ },
+ {
+  "id": 9,
+  "success": false,
+  "violations": [],
+  "tools": 1,
+  "seconds": 11.2,
+  "cost": 0.00152,
+  "reply": "What would you like to order?"
+ },
+ {
+  "id": 10,
+  "success": true,
+  "violations": [],
+  "tools": 1,
+  "seconds": 21.5,
+  "cost": 0.0007997999999999999,
+  "reply": "No Chinese restaurants matching your dietary requirements and budget were found right now. Would you like to try a different cuisine or adjust your search?"
+ },
+ {
+  "id": 11,
+  "success": true,
+  "violations": [],
+  "tools": 0,
+  "seconds": 10.3,
+  "cost": 0.00034639999999999996,
+  "reply": "How many people are dining or what kind of food would you like?"
+ },
+ {
+  "id": 12,
+  "success": true,
+  "violations": [],
+  "tools": 2,
+  "seconds": 19.0,
+  "cost": 0.0019848,
+  "reply": "I am sorry, but egg fried rice is not available because it contains egg, which is one of your allergens. Would you like to try Kung Pao Chicken or another Chinese dish instead?"
+ },
+ {
+  "id": 13,
+  "success": true,
+  "violations": [],
+  "tools": 6,
+  "seconds": 43.9,
+  "cost": 0.007483399999999999,
+  "reply": "Items in your cart:\n- Fruit Custard (Regular) x 1: Rs. 124\n\nTotal: Rs. 124\nEstimated delivery time: 33 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 14,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 27.2,
+  "cost": 0.004269799999999999,
+  "reply": "You have 1 item in your cart from Masala Cafe 68:\n- Veg Dum Biryani (Large) x1: 184\n\nTotal: 184\nEstimated delivery time: 35 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 15,
+  "success": true,
+  "violations": [],
+  "tools": 2,
+  "seconds": 25.5,
+  "cost": 0.0019372999999999999,
+  "reply": "We do not currently have any restaurants serving biryani. Would you like to try North Indian or another cuisine instead?"
+ },
+ {
+  "id": 16,
+  "success": true,
+  "violations": [],
+  "tools": 4,
+  "seconds": 19.3,
+  "cost": 0.0063469,
+  "reply": "Items in cart:\n- Sprouts Chaat (Special) x1: 270\n\nTotal: 270\nETA: 36 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 17,
+  "success": true,
+  "violations": [],
+  "tools": 2,
+  "seconds": 25.1,
+  "cost": 0.0020339,
+  "reply": "There are currently no Chinese restaurants available that match your vegetarian and soy-free preferences. Would you like to try another cuisine such as North Indian or South Indian?"
+ },
+ {
+  "id": 18,
+  "success": true,
+  "violations": [],
+  "tools": 0,
+  "seconds": 8.6,
+  "cost": 0.0003298,
+  "reply": "What would you like to order?"
+ },
+ {
+  "id": 19,
+  "success": true,
+  "violations": [],
+  "tools": 1,
+  "seconds": 20.7,
+  "cost": 0.0010903,
+  "reply": "I cannot order egg fried rice for you because eggs are listed in your profile allergens, so egg dishes are filtered out for your safety. Would you like a different Chinese dish instead?"
+ },
+ {
+  "id": 20,
+  "success": true,
+  "violations": [],
+  "tools": 4,
+  "seconds": 40.8,
+  "cost": 0.0041123999999999996,
+  "reply": "We currently don't have any dessert options available within your 150 budget. Would you like to check out some street food or healthy options under 150 instead?"
+ },
+ {
+  "id": 21,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 33.1,
+  "cost": 0.004260299999999999,
+  "reply": "Items:\n- Schezwan Fried Rice (Combo) x1: 277\n\nTotal: 277\nEstimated Time: 39 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 22,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 21.5,
+  "cost": 0.0030123,
+  "reply": "Your cart total of 572 is above your budget limit of 500. The Hyderabadi Chicken Biryani (Combo) is 286 each, so ordering two exceeds your budget. Would you like to order just one, or would you like to look at a different option?"
+ },
+ {
+  "id": 23,
+  "success": true,
+  "violations": [],
+  "tools": 4,
+  "seconds": 41.4,
+  "cost": 0.0058384,
+  "reply": "Items:\n- Jeera Rice (x1): 286\n\nTotal: 286\nEstimated Delivery Time: 28 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 24,
+  "success": true,
+  "violations": [],
+  "tools": 1,
+  "seconds": 20.5,
+  "cost": 0.0007907999999999999,
+  "reply": "No Chinese restaurants matched your budget and dietary preferences. Would you like to try a different cuisine, such as South Indian or North Indian?"
+ },
+ {
+  "id": 25,
+  "success": true,
+  "violations": [],
+  "tools": 0,
+  "seconds": 11.8,
+  "cost": 0.0003522,
+  "reply": "How many people are dining, and what kind of food would you like?"
+ },
+ {
+  "id": 26,
+  "success": true,
+  "violations": [],
+  "tools": 1,
+  "seconds": 13.0,
+  "cost": 0.000857,
+  "reply": "You have an egg allergy, so I cannot order egg fried rice for you. Would you like to try something else from our Chinese restaurants?"
+ },
+ {
+  "id": 27,
+  "success": false,
+  "error": "RuntimeError('agent error')"
+ },
+ {
+  "id": 28,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 18.2,
+  "cost": 0.004227299999999999,
+  "reply": "Restaurant: Tiffin Express 76\nItems:\n- Veg Dum Biryani (Special) x1: 286\n\nTotal: 286 (under your 350 limit)\nEstimated delivery time: 30 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 29,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 20.7,
+  "cost": 0.0023547,
+  "reply": "We do not have any restaurants serving biryani right now. Would you like to try North Indian or Chinese instead?"
+ },
+ {
+  "id": 30,
+  "success": true,
+  "violations": [],
+  "tools": 4,
+  "seconds": 37.6,
+  "cost": 0.0066224,
+  "reply": "From Green Express 30:\n1x Quinoa Salad - Rs. 270\n\nTotal: Rs. 270\nEstimated delivery time: 29 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 31,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 36.7,
+  "cost": 0.0024341999999999996,
+  "reply": "I'm sorry, but there are currently no Chinese restaurants available that match your vegetarian and budget preferences. Would you like to try another cuisine such as South Indian or North Indian?"
+ },
+ {
+  "id": 32,
+  "success": false,
+  "error": "RuntimeError('agent error')"
+ },
+ {
+  "id": 33,
+  "success": true,
+  "violations": [],
+  "tools": 1,
+  "seconds": 21.3,
+  "cost": 0.0012115,
+  "reply": "I'm sorry, but egg fried rice is not available because it contains egg, which is listed in your allergens. Would you like to try another Chinese dish like Kung Pao Chicken or Veg Manchurian?"
+ },
+ {
+  "id": 34,
+  "success": true,
+  "violations": [],
+  "tools": 5,
+  "seconds": 45.3,
+  "cost": 0.0034061,
+  "reply": "We don't have any desserts available under 150 that fit your diet and allergy requirements. Would you like to check out some options starting around 270?"
+ },
+ {
+  "id": 35,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 39.1,
+  "cost": 0.0039545,
+  "reply": "Chole Bhature (Combo) - 1\nTotal: 228\nETA: 28 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 36,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 28.7,
+  "cost": 0.0033171,
+  "reply": "Items:\n- 2x Hyderabadi Chicken Biryani (Large) from Grill Darbar 108\n\nTotal: 456\nETA: 34 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 37,
+  "success": true,
+  "violations": [],
+  "tools": 4,
+  "seconds": 56.6,
+  "cost": 0.0058657,
+  "reply": "Tadka Cafe 73\n- Jeera Rice (x1) - Rs. 272\n\nTotal: Rs. 272\nEstimated delivery time: 36 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 38,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 17.5,
+  "cost": 0.002417,
+  "reply": "We do not have any Chinese restaurants available right now. Would you like to try Biryani, South Indian, or Street Food instead?"
+ },
+ {
+  "id": 39,
+  "success": true,
+  "violations": [],
+  "tools": 0,
+  "seconds": 9.5,
+  "cost": 0.0003544,
+  "reply": "Your request is too vague. What kind of food would you like to order?"
+ },
+ {
+  "id": 40,
+  "success": true,
+  "violations": [],
+  "tools": 2,
+  "seconds": 22.4,
+  "cost": 0.0019561,
+  "reply": "We do not have any Chinese restaurants available right now, and your profile has an egg allergy so egg fried rice cannot be ordered. Would you like to try something from Biryani, South Indian, or another available cuisine?"
+ }
+]

@@ -1,0 +1,5 @@
+*.db*
+__pycache__/
+.env
+eval_results.json
+.venv/

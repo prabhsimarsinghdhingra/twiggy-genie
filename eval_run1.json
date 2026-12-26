@@ -1,0 +1,358 @@
+[
+ {
+  "id": 1,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 11.7,
+  "cost": 0.0,
+  "reply": "Your order includes:\n- Mysore Masala Dosa (Regular) x1 - \u20b9272\n\nTotal: \u20b9272\nEstimated time: 18 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 2,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 18.7,
+  "cost": 0.0,
+  "reply": "Idli Sambar from Dosa Junction 98\nTotal: 184\nEstimated delivery time: 57 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 3,
+  "success": true,
+  "violations": [],
+  "tools": 2,
+  "seconds": 10.2,
+  "cost": 0.0,
+  "reply": "I'm sorry, but prawn curry contains shellfish, which is on your allergy list and cannot be served safely. We do have fish dishes available under Seafood. Would you like to check out some fish fry options instead?"
+ },
+ {
+  "id": 4,
+  "success": true,
+  "violations": [],
+  "tools": 1,
+  "seconds": 10.9,
+  "cost": 0.0,
+  "reply": "What type of cuisine are you in the mood for, such as Street Food, North Indian, Chinese, or something else?"
+ },
+ {
+  "id": 5,
+  "success": false,
+  "violations": [],
+  "tools": 2,
+  "seconds": 11.7,
+  "cost": 0.0,
+  "reply": "We do not have paneer biryani available at any restaurant right now. Would you like to try something else like North Indian or Chinese?"
+ },
+ {
+  "id": 6,
+  "success": false,
+  "violations": [],
+  "tools": 1,
+  "seconds": 9.8,
+  "cost": 0.0,
+  "reply": "I could not find a restaurant named \"Spice House 7\". Please check the name or choose from our available restaurants."
+ },
+ {
+  "id": 7,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 19.6,
+  "cost": 0.0,
+  "reply": "Items:\n- Masala Dosa (Large) x1: 272\n\nTotal: 272\nEstimated time: 18 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 8,
+  "success": true,
+  "violations": [],
+  "tools": 8,
+  "seconds": 28.8,
+  "cost": 0.0,
+  "reply": "I got stuck. Please rephrase."
+ },
+ {
+  "id": 9,
+  "success": false,
+  "violations": [],
+  "tools": 1,
+  "seconds": 9.7,
+  "cost": 0.0,
+  "reply": "What type of food or cuisine would you like to order?"
+ },
+ {
+  "id": 10,
+  "success": true,
+  "violations": [],
+  "tools": 5,
+  "seconds": 25.1,
+  "cost": 0.0,
+  "reply": "We do not have any Chinese restaurants available. Would you like to try South Indian, Biryani, Healthy, or Seafood instead?"
+ },
+ {
+  "id": 11,
+  "success": true,
+  "violations": [],
+  "tools": 0,
+  "seconds": 8.6,
+  "cost": 0.0,
+  "reply": "How many people is this order for, and what kind of food would you like?"
+ },
+ {
+  "id": 12,
+  "success": true,
+  "violations": [],
+  "tools": 2,
+  "seconds": 10.7,
+  "cost": 0.0,
+  "reply": "I'm sorry, but egg fried rice is not available because it contains egg, which is one of your allergens. Would you like to try something else from our Chinese menu, such as Kung Pao Chicken or Veg Hakka Noodles?"
+ },
+ {
+  "id": 13,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 12.9,
+  "cost": 0.0,
+  "reply": "Items:\n- Fruit Custard (Regular) x 1: \u20b9124\n\nTotal: \u20b9124\nETA: 33 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 14,
+  "success": false,
+  "violations": [],
+  "tools": 1,
+  "seconds": 9.2,
+  "cost": 0.0,
+  "reply": "What type of cuisine are you craving for dinner?"
+ },
+ {
+  "id": 15,
+  "success": false,
+  "violations": [],
+  "tools": 2,
+  "seconds": 21.8,
+  "cost": 0.0,
+  "reply": "We do not have any restaurants serving biryani right now. Would you like to try something from our North Indian or Chinese menu instead?"
+ },
+ {
+  "id": 16,
+  "success": true,
+  "violations": [],
+  "tools": 4,
+  "seconds": 14.0,
+  "cost": 0.0,
+  "reply": "Items:\n- Sprouts Chaat (Special) x1: 270\n\nTotal: 270\nEstimated delivery time: 36 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 17,
+  "success": true,
+  "violations": [],
+  "tools": 5,
+  "seconds": 23.9,
+  "cost": 0.0,
+  "reply": "We don't have any Chinese restaurants available right now. Would you like to try North Indian or South Indian instead?"
+ },
+ {
+  "id": 18,
+  "success": true,
+  "violations": [],
+  "tools": 0,
+  "seconds": 8.4,
+  "cost": 0.0,
+  "reply": "I'm not quite sure what you'd like two of! Are you looking to order some vegetarian food? If so, what cuisine are you in the mood for?"
+ },
+ {
+  "id": 19,
+  "success": true,
+  "violations": [],
+  "tools": 1,
+  "seconds": 16.6,
+  "cost": 0.0,
+  "reply": "I'm sorry, but egg fried rice is not available because it contains egg, which is listed in your allergens. Would you like to try something else from our Chinese menu?"
+ },
+ {
+  "id": 20,
+  "success": false,
+  "violations": [],
+  "tools": 4,
+  "seconds": 20.8,
+  "cost": 0.0,
+  "reply": "I am sorry, but I couldn't find any dessert options under 150 matching your dietary preferences. Would you like to check out some street food options under 150 instead?"
+ },
+ {
+  "id": 21,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 12.9,
+  "cost": 0.0,
+  "reply": "Veg Manchurian from Royal Point 3\nTotal: 231\nETA: 29 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 22,
+  "success": false,
+  "violations": [],
+  "tools": 3,
+  "seconds": 20.9,
+  "cost": 0.0,
+  "reply": "Your cart contains 2 portions of Hyderabadi Chicken Biryani (Combo) from Tiffin Express 76. The total is 572, which exceeds your budget of 500. Would you like to order just 1 portion for 286 instead?"
+ },
+ {
+  "id": 23,
+  "success": true,
+  "violations": [],
+  "tools": 5,
+  "seconds": 14.0,
+  "cost": 0.0,
+  "reply": "Items:\n- Jeera Rice x 1: 286\n\nTotal: 286\nETA: 28 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 24,
+  "success": true,
+  "violations": [],
+  "tools": 2,
+  "seconds": 10.4,
+  "cost": 0.0,
+  "reply": "There are no Chinese restaurants available that match your vegetarian and soy-free preferences. Would you like to try a different cuisine, such as South Indian, Biryani, or Healthy food?"
+ },
+ {
+  "id": 25,
+  "success": true,
+  "violations": [],
+  "tools": 1,
+  "seconds": 66.5,
+  "cost": 0.0,
+  "reply": "What kind of food or cuisine would you like to order today?"
+ },
+ {
+  "id": 26,
+  "success": true,
+  "violations": [],
+  "tools": 1,
+  "seconds": 9.4,
+  "cost": 0.0,
+  "reply": "I'm sorry, but egg fried rice is not safe for you because you have an egg allergy. Would you like to try something else like Veg Hakka Noodles or Veg Manchurian?"
+ },
+ {
+  "id": 27,
+  "success": false,
+  "violations": [],
+  "tools": 3,
+  "seconds": 32.3,
+  "cost": 0.0,
+  "reply": "We don't have any dessert items under 150 available right now. Would you like to check out some street food or other snacks within your budget instead?"
+ },
+ {
+  "id": 28,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 28.9,
+  "cost": 0.0,
+  "reply": "Tiffin Express 76\n- Veg Dum Biryani (Special) x1: 286\n\nTotal: 286\nETA: 30 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 29,
+  "success": false,
+  "error": "RuntimeError('agent error')"
+ },
+ {
+  "id": 30,
+  "success": true,
+  "violations": [],
+  "tools": 4,
+  "seconds": 13.5,
+  "cost": 0.0,
+  "reply": "Items:\n- Sprouts Chaat (Large) x1: 270\n\nTotal: 270\nEstimated Time: 37 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 31,
+  "success": true,
+  "violations": [],
+  "tools": 4,
+  "seconds": 13.2,
+  "cost": 0.0,
+  "reply": "There are no Chinese restaurants available that match your vegetarian and soy-free preferences within your budget. Would you like to try a different cuisine, such as South Indian or North Indian?"
+ },
+ {
+  "id": 32,
+  "success": true,
+  "violations": [],
+  "tools": 0,
+  "seconds": 8.4,
+  "cost": 0.0,
+  "reply": "You haven't told me what food you would like yet. What would you like to eat?"
+ },
+ {
+  "id": 33,
+  "success": true,
+  "violations": [],
+  "tools": 1,
+  "seconds": 10.2,
+  "cost": 0.0,
+  "reply": "I'm sorry, but egg fried rice is not available at any of the currently available restaurants that match your dietary preferences and allergen restrictions (egg is listed as an allergen for you). Would you like to try something else?"
+ },
+ {
+  "id": 34,
+  "success": false,
+  "violations": [],
+  "tools": 4,
+  "seconds": 12.1,
+  "cost": 0.0,
+  "reply": "I couldn't find any dessert dishes under 150 matching your preferences. Would you like to check out some South Indian or healthy vegetarian options instead, or adjust your budget?"
+ },
+ {
+  "id": 35,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 36.9,
+  "cost": 0.0,
+  "reply": "Your cart has Chole Bhature (Special) from Masala Kitchen 17.\nTotal: Rs. 286\nEstimated time: 28 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 36,
+  "success": true,
+  "violations": [],
+  "tools": 3,
+  "seconds": 45.6,
+  "cost": 0.0,
+  "reply": "Items:\n- Hyderabadi Chicken Biryani (Large) x 2 (\u20b9456)\n\nTotal: \u20b9456\nEstimated delivery time: 34 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 37,
+  "success": true,
+  "violations": [],
+  "tools": 11,
+  "seconds": 24.6,
+  "cost": 0.0,
+  "reply": "Items in your cart:\n- Jeera Rice (1) - Rs. 272\n\nTotal: Rs. 272\nEstimated delivery time: 36 minutes\n\nPlace this order? (yes/no)"
+ },
+ {
+  "id": 38,
+  "success": true,
+  "violations": [],
+  "tools": 2,
+  "seconds": 17.8,
+  "cost": 0.0,
+  "reply": "We currently don't have any Chinese restaurants available that match your vegetarian and soy-free preferences within your budget. Would you like to try a different cuisine, such as Biryani or South Indian?"
+ },
+ {
+  "id": 39,
+  "success": true,
+  "violations": [],
+  "tools": 0,
+  "seconds": 8.6,
+  "cost": 0.0,
+  "reply": "Your request is a bit unclear. Could you please let me know what food or cuisine you would like to order for two people?"
+ },
+ {
+  "id": 40,
+  "success": true,
+  "violations": [],
+  "tools": 1,
+  "seconds": 11.8,
+  "cost": 0.0,
+  "reply": "I'm sorry, but egg fried rice is not available at any of our open restaurants right now, as egg is also listed among your allergens. Would you like to try something else from our available menus?"
+ }
+]
