@@ -39,3 +39,17 @@ DATABASE_URL, WEB_CONCURRENCY=2, DB_POOL=5, TRUSTED_HOPS (proxies in front, for 
 
 ## Live demo
 https://twiggy-genie-lwij.onrender.com
+
+## Setup
+Python 3.12. Run `pip install -r requirements.txt`, set the variables in `.env.example` in your shell, then `python server.py`.
+
+## Test login
+Email `judge@twiggy.test`, password `TwiggyDemo2026` (demo account).
+
+## Feature status
+- Built: M1-M6, visible tool calls, live cart, reorder, delivery map (simulated position), voice via browser speech API, demo payment (no money moves).
+- Partial: G1 (tool steps stream, reply text does not), G3 (order page polls; nothing is pushed into chat).
+- Not built: G2 preference memory in chat, group orders, weather or time suggestions.
+
+## AI usage log
+Claude (Anthropic) generated most of the code and documentation. I ran it locally, tested it, ran the evals with Gemini and deployed it. Gemini 3.5 Flash-Lite powers Genie.
